@@ -649,3 +649,11 @@ If SAGE helps your research or your rankings, please **star ⭐ the repository**
 **License:** [MIT](LICENSE) — Copyright (c) 2026 Taqi Molavi
 
 </div>
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: Canonical 3-pillar SEO, Entity AEO, and GEO HTML audit engine (`SageAuditor`); consumed optionally by `mcp-geo-server` (`[sage]` extra).
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
