@@ -11,3 +11,10 @@ sage audit https://example.com
 
 برای مشاهده‌ی دمو: [Hugging Face](https://huggingface.co/spaces/taqimolavi/sage-audit) · [PyPI](https://pypi.org/project/sage-audit/) · [GitHub](https://github.com/tmolavi/sage-audit)
 
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## معماری و یکپارچه‌سازی در اکوسیستم
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: موتور ممیزی سه‌ستونی سئو تکنیکال، AEO موجودیت‌محور و GEO (`SageAuditor`)؛ قابل‌استفاده به‌صورت اختیاری در `mcp-geo-server` (افزونه `[sage]`).
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
